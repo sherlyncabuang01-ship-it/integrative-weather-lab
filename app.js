@@ -22,6 +22,8 @@ async function fetchWeather() {
         const data = await response.json();
         const weather = data.current;
 
+
+// Weather API integration feature branch
         output.innerHTML = `
             <h2>Current Weather</h2>
             <p>Temperature: ${weather.temperature_2m} °C</p>
