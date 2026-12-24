@@ -23,6 +23,9 @@ async function fetchWeather() {
         const weather = data.current;
 
 
+// Feature branch: weather API integration and error handling
+
+
 // Weather API integration feature branch
         output.innerHTML = `
             <h2>Current Weather</h2>
