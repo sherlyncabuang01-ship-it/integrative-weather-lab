@@ -38,3 +38,4 @@ async function fetchWeather() {
 }
 
 fetchBtn.addEventListener("click", fetchWeather);
+
