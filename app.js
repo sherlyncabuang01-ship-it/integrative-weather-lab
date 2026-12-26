@@ -42,5 +42,3 @@ feat: update weather integration.
     }
 }
 
-fetchBtn.addEventListener("click", fetchWeather);
-
