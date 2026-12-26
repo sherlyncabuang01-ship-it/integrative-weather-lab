@@ -1,4 +1,3 @@
-
 const button = document.getElementById("fetchBtn");
 const output = document.getElementById("output");
 const citySelect = document.getElementById("city");
@@ -12,7 +11,7 @@ button.addEventListener("click", async function () {
 
     try {
         const response = await fetch(
-            `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m`
+            `https://api.open-meteo.com/v1/forecast-invalid?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m`
         );
 
         if (!response.ok) {
