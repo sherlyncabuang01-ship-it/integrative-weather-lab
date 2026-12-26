@@ -1,4 +1,3 @@
-
 const citySelect = document.getElementById("city");
 const fetchBtn = document.getElementById("fetchBtn");
 const output = document.getElementById("output");
