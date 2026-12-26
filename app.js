@@ -22,7 +22,7 @@ async function fetchWeather() {
         const data = await response.json();
         const weather = data.current;
 
-
+feat: update weather integration.
 // Feature branch: weather API integration and error handling
 
 
