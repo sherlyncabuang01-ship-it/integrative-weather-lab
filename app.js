@@ -22,11 +22,10 @@ async function fetchWeather() {
         const data = await response.json();
         const weather = data.current;
 
-feat: update weather integration.
-// Feature branch: weather API integration and error handling
+        if (!weather) {
+            throw new Error("Weather data is missing.");
+        }
 
-
-// Weather API integration feature branch
         output.innerHTML = `
             <h2>Current Weather</h2>
             <p>Temperature: ${weather.temperature_2m} °C</p>
@@ -36,9 +35,11 @@ feat: update weather integration.
             <p>Wind Speed: ${weather.wind_speed_10m} km/h</p>
             <p>Weather Code: ${weather.weather_code}</p>
         `;
+
     } catch (error) {
         output.textContent = `Error fetching weather: ${error.message}`;
         console.error(error);
     }
 }
 
+fetchBtn.addEventListener("click", fetchWeather);
